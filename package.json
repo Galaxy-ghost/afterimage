@@ -1,0 +1,23 @@
+{
+  "name": "afterimage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Rewinds a Linux, WSL or Docker disk to the moment before rm -rf and brings the files back.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node cli/build.mjs",
+    "preview": "vite preview",
+    "lint": "biome check ."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "^26.0.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}
